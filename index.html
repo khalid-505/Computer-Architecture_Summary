@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Computer Architecture — الملخص الشامل التفاعلي (عربي + English)
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" id="backdrop"></div>
+    <div class="app-shell">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <h1>Computer Architecture</h1>
+          <p>ملخص شامل + 60 سؤال • عربي × English</p>
+        </div>
+        <div class="search-wrap">
+          <input
+            class="search-input"
+            id="searchInput"
+            type="search"
+            placeholder="ابحث عن مصطلح، تعليمة، أو سؤال…"
+          />
+        </div>
+        <nav class="nav-scroll">
+          <div class="nav-group-title">الرئيسية</div>
+          <button class="nav-btn active" data-view="home">
+            <span>🏠 لوحة المتابعة</span>
+          </button>
+
+          <div class="nav-group-title">الشرح الكامل (113 سلايد)</div>
+          <button class="nav-btn" data-view="ch1">
+            <span>1️⃣ نقل المسجلات والعمليات</span
+            ><span class="nav-badge" id="badge-ch1">0/6</span>
+          </button>
+          <button class="nav-btn" data-view="ch2">
+            <span>2️⃣ تنظيم الحاسب الأساسي</span
+            ><span class="nav-badge" id="badge-ch2">0/7</span>
+          </button>
+          <button class="nav-btn" data-view="ch3">
+            <span>3️⃣ برمجة الحاسب الأساسي</span
+            ><span class="nav-badge" id="badge-ch3">0/4</span>
+          </button>
+
+          <div class="nav-group-title">المذاكرة التفاعلية</div>
+          <button class="nav-btn" data-view="labs">
+            <span>🧪 المعامل التفاعلية</span
+            ><span class="nav-badge">4 Labs</span>
+          </button>
+          <button class="nav-btn" data-view="quiz">
+            <span>📝 بنك الأسئلة</span><span class="nav-badge">60 Q</span>
+          </button>
+          <button class="nav-btn" data-view="flashcards">
+            <span>🃏 Flashcards</span><span class="nav-badge">30</span>
+          </button>
+          <button class="nav-btn" data-view="cheatsheet">
+            <span>⚡ ورقة ليلة الامتحان</span>
+          </button>
+
+          <div class="nav-group-title">نسخة الطباعة</div>
+          <a
+            class="nav-btn"
+            href="Computer_Architecture_Complete_Guide_AR_EN.pdf"
+            target="_blank"
+            style="text-decoration: none"
+            ><span>📄 تحميل نسخة PDF</span><span class="nav-badge">A4</span></a
+          >
+        </nav>
+        <div class="sidebar-footer">
+          <div class="mini-progress">
+            <span>نسبة إنجاز المنهج</span
+            ><span id="progressText">0/17 (0%)</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Area -->
+      <div class="main-area">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="menu-toggle" id="menuBtn" aria-label="Menu">
+              ☰
+            </button>
+            <strong style="font-size: 0.95rem"
+              >معمارية الحاسب —
+              <span class="en">M. Morris Mano Guide</span></strong
+            >
+          </div>
+          <div class="topbar-right">
+            <button class="icon-btn" id="fontDecBtn" title="تصغير الخط">
+              A-
+            </button>
+            <button class="icon-btn" id="fontIncBtn" title="تكبير الخط">
+              A+
+            </button>
+            <button
+              class="icon-btn"
+              id="themeBtn"
+              title="الوضع الليلي / النهاري"
+            >
+              🌓
+            </button>
+          </div>
+        </header>
+
+        <main class="content">
+          <div id="searchResults" class="search-results hidden"></div>
+          <div id="view"></div>
+          <footer class="footer-note">⚡Created By <span>KH3LΞD </span></footer>
+        </main>
+      </div>
+    </div>
+
+    <!-- Scripts (Single source of truth shared with PDF Book) -->
+    <script src="diagrams.js"></script>
+    <script src="content.js"></script>
+    <script src="questions.js"></script>
+    <script src="flashcards.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
